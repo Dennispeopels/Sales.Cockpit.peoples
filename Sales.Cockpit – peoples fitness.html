@@ -273,12 +273,12 @@
 
 <script>
 
-const API_KEY = '$2a$10$FOEYQP0GOS7RLF9b5d4/HebX6g7yEFwhYU7kN9vocgiyD5a8dp1qG';
+const API_KEY = '$2a$10$m0W7aXfwbNaFwlROcfOV4.GYXfIIjW32YSj4hzNRS/xb0qY82Ea..';
 const JSONBIN_URL = 'https://api.jsonbin.io/v3/b';
 const BIN_KEY = 'peoples_bin_id';
 
 async function getBinId() {
-  return '6a042a4badc21f119a925b81';
+  return '6ad60047ac6210605a3ea702';
 }
 
 async function readBin() {
@@ -334,7 +334,7 @@ async function loadData(showSpinner=false){
 }
 
 // Auto-refresh every 60 seconds
-setInterval(()=>loadData(false), 60000);
+setInterval(()=>{ if(!document.hidden) loadData(false); }, 300000);
 loadData(true);
 
 // ---- NAV ----
